@@ -2,7 +2,7 @@
 
 Calculateur de salaire net pour le Luxembourg.
 
-**Le site sera bientôt en ligne.**
+**Site : https://gctom57.github.io/lux-salary/**
 
 ## Ce que fait l'outil
 
@@ -21,4 +21,6 @@ Les résultats sont des estimations, sans garantie. Ils peuvent contenir des err
 
 ## À propos de ce dépôt
 
-Ce dépôt contiendra uniquement les fichiers générés du site.
+Ce dépôt contient uniquement les fichiers générés du site. Ils sont remplacés à chaque publication.
+
+Les licences des bibliothèques utilisées sont dans `3rdpartylicenses.txt`.
